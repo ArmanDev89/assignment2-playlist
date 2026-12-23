@@ -2,7 +2,8 @@
 
 ## 1. What the program does
 
-[3 to 5 sentences: what Artist, Song and Playlist do, how they are connected, what Main shows]
+The program is a simple imitation of a music app. There are artists, who can have multiple playlists and songs, and songs, which can belong only to one artist and many playlists. Artist owns one or many songs and has a debut year and his genre. Song can be played and liked. Playlist is a class that manages everything associated with songs and artists. Playlist can add and remove songs, change their top and give information. Main shows all the operations done regarding objects with these classes. 
+
 
 ![Class diagram](docs/classes.png)
 
@@ -28,15 +29,16 @@ All tests passing:
 
 **Why may getArtist() return the object itself, while getSongs() must return a new array?**
 
-[your answer; think: can anyone change an Artist? what could someone do with the real songs array?]
+Artist class cannot be changed, while song array in playlist is changeable, so original playlist's data integrity can be violated.
+
 
 **Why is the link between Playlist and Song an aggregation?**
 
-[your answer; think: what happens to a song when it is removed or the playlist is gone?]
+If song is removed from playlist or playlist is deleted, song object continue to exist.
 
 **One bug I met and how I fixed it**
 
-[what went wrong, why, how you fixed it]
+likes / plays always returned 0, because it was integer division and was fixed by adding (double) in front
 
 ## 4. AI use
 
