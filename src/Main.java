@@ -1,15 +1,16 @@
 public class Main{
     public static void main(String[] args) {
         Artist yeat = new Artist("Yeat", "rage", 2021);
-        Artist carti = new Artist("Playboi Carti", "hip-hop", 7);
+        Artist carti = new Artist("Playboi Carti", "hip-hop", 2015);
         Artist invalidTravis = new Artist(null, "", 1000);
 
         System.out.println("Invalid artist - " + invalidTravis);
 
         Song twizzyRich = new Song("Twizzy Rich", yeat, 162);
         Song moneySoBig = new Song("Monëy so big", yeat, 161);
+        Song a = new Song("Arman", yeat, 180);
         Song rockstarMade = new Song("Rockstar Made", carti, 194);
-        Song onThatTime = new Song("On That Time", a2, 102);
+        Song onThatTime = new Song("On That Time", carti, 102);
         Song inv = new Song("", null, 9999);
 
         System.out.println("Invalid song - " + inv);
@@ -24,6 +25,7 @@ public class Main{
 
         wholeLottaRed.add(twizzyRich);
         wholeLottaRed.add(onThatTime);
+        wholeLottaRed.add(a);
 
         up2me.playAll();
         up2me.playAll();
